@@ -3,7 +3,7 @@ Input.exe - Returns the input type and input values by the user...
 
 (c) 2016 - Karanveer Chouhan [kvc]
 Email: karanveerchouhan@gmail.com
-www.thebateam.org
+https://batch-man.com
 June 5, 2016
 No warranties. Please feel free to modify and re-distribute.
 
@@ -29,14 +29,14 @@ int main(int argc, char *argv[])
 		<< " Created by: Kvc" <<endl
 		<< " June 5, 2016" <<endl
 		<< " karanveerchouhan@gmail.com " <<endl
-		<< " Visit: www.thebateam.org" <<endl<<endl
+		<< " Visit: https://batch-man.com" <<endl<<endl
 		<< "You can get more batch plugins like this on the website above..."<<endl
 		<< "Usage:" <<endl
 		<< " Input.exe \t - \t Normal Usage [Without Mouse Hover Info]" <<endl
 		<< " Input.exe F\t - \t Full Usage [With Mouse Hover Info, may use aLot of CPU]" <<endl
 		<< " Input.exe H\t- \t Help Msg" <<endl
 		<< " For help, type 'h' after Input... otherwise call it as it is." <<endl
-		<< " #Kvc with #TheBATeam"<<endl;
+		<< " #Kvc with #TheBATeam (Now Batch-Man)"<<endl;
 		return 0;
 	}
 	}

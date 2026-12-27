@@ -9,7 +9,7 @@
  Created by: Kvc
  June 5, 2016
  karanveerchouhan@gmail.com 
- Visit: www.thebateam.org
+ Visit: https://batch-man.com (Note: thebateam.org is retired; batch-man.com is the next generation of the TheBATeam project and is actively managed)
 
 You can get more batch plugins like this on the website above...
 Usage:
@@ -17,4 +17,4 @@ Usage:
  Input.exe F	 - 	 Full Usage [With Mouse Hover Info, may use aLot of CPU]
  Input.exe H	- 	 Help Msg
  For help, type 'h' after Input... otherwise call it as it is.
- #Kvc with #TheBATeam
+ #Kvc with #TheBATeam (Now Batch-Man)

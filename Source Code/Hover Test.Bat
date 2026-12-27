@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title Hover Test- Demo - www.thebateam.org
+Title Hover Test- Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 
 color 08

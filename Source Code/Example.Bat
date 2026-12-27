@@ -1,7 +1,7 @@
 @Echo off
 cls
 
-Title Input - Demo - www.thebateam.org
+Title Input - Demo - https://batch-man.com
 Set "Path=%Path%;%cd%;%cd%\files"
 Color 0a
 Echo. Please Click with MOUSE or Press KEYBOARD button now!
